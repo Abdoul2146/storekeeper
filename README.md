@@ -82,6 +82,10 @@ flutter run
 ```bash
 flutter build apk --release
 ```
+---
+link to apk: https://drive.google.com/file/d/1NH_9AzczxwaXamf1bQw0ov3moBch7zuR/view?usp=drivesdk
+
+Link to video demo: https://drive.google.com/file/d/1OV9dZpjImm8ovDkP90SeKI_c8hXUaZdl/view?usp=drivesdk
 
 ---
 
